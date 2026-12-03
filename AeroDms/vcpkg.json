@@ -1,0 +1,9 @@
+{
+  "name": "aerodms",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "podofo",
+    "7zip",
+    "bit7z"
+  ]
+}
